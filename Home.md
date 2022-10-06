@@ -21,3 +21,5 @@
 웹페이지 디자인 및 기능 구현을 위해 html, css, javascript 공부 <br>
 현재까지 한 공부를 토대로 웹페이지 디자인 틀 구현 <br>
 진행상황 팀원들과 공유 <br>
+## 개발 환경)
+<img src ="https://user-images.githubusercontent.com/50102517/194309732-521c2fb6-6ec6-4209-b878-627354164bf1.png" width="700" height="500"/>
